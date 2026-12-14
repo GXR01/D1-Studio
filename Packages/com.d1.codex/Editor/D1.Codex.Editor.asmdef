@@ -1,0 +1,10 @@
+{
+  "name": "D1.Codex.Editor",
+  "references": [
+    "MCPForUnity.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

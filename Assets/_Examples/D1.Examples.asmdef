@@ -1,0 +1,13 @@
+{
+  "name": "D1.Examples",
+  "references": [
+    "Game.Core",
+    "Game.Runtime",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Cinemachine",
+    "UniTask",
+    "LitMotion",
+    "LitMotion.Extensions"
+  ]
+}

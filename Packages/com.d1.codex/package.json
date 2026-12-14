@@ -1,0 +1,11 @@
+{
+  "name": "com.d1.codex",
+  "version": "1.0.0",
+  "displayName": "D1 Codex",
+  "unity": "2022.3",
+  "description": "Project-scoped Codex and MCP workspace for Tuanjie on Windows",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.coplaydev.unity-mcp": "10.3.0"
+  }
+}

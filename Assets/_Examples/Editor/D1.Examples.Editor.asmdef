@@ -1,0 +1,9 @@
+{
+  "name": "D1.Examples.Editor",
+  "references": [
+    "D1.Examples"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}
